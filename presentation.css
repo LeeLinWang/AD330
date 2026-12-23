@@ -9,3 +9,37 @@ body{display:block;background:#f2f3ec;min-height:100dvh;overflow-x:hidden;color:
 .answer-points{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:16px}.answer-points li{position:relative;padding-left:22px;color:#5b7053;font-size:15px;line-height:1.7}.answer-points li:before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;background:#8ba96b;border-radius:50%}.scene-time{margin-left:auto;font-size:9px;white-space:nowrap;color:#91a182;letter-spacing:.3px;font-weight:500}.answer-lead{font-size:21px;font-weight:600;line-height:1.5;margin:25px 0}.showcase-note{margin-top:32px}.presentation-tags{margin-top:23px}.walkthrough-question{margin-top:12px}#walkthrough-content{padding-top:15px}#walkthrough{justify-content:center}#presentation-layout{min-height:0;height:calc(100dvh - 87px)}body.presenting{height:100dvh;overflow:hidden}
 @media(min-width:901px) and (max-height:780px){#presentation-layout{height:calc(100dvh - 65px)}#phone{height:calc(100dvh - 160px)}.presentation-tags{display:none}.answer-lead{font-size:19px;line-height:1.5;margin:22px 0}.answer-points li{font-size:14px;line-height:1.6}.answer-points{gap:14px;margin-top:20px}.showcase-note{margin-top:25px}.scene-time{font-size:8px}}
 @media(max-width:900px){body.presenting{height:auto;overflow:auto}#presentation-layout{height:auto}.answer-lead{font-size:19px;margin:18px 0}.answer-points{gap:11px;margin:17px 0}.answer-points li{font-size:14px}.showcase-note{margin-top:20px}#walkthrough-content{padding-top:0}.scene-time{font-size:8px}}
+
+/* Larger presenter text, including at 75% browser zoom. */
+@media(min-width:901px){
+ #walkthrough .walkthrough-question{font-size:clamp(38px,3vw,50px);line-height:1.16;letter-spacing:-1.5px;max-width:none}
+ #walkthrough .answer-lead{font-size:29px;line-height:1.45;color:#254b37;margin:25px 0}
+ #walkthrough .answer-points li{font-size:23px;line-height:1.55;color:#435c3d;padding-left:24px}
+ #walkthrough .answer-points{gap:18px}
+ #walkthrough .answer-copy p{font-size:22px;line-height:1.6}
+ #walkthrough .walkthrough-chapter{font-size:12px;letter-spacing:1.3px}
+ #walkthrough .question-number{font-size:14px}
+ #walkthrough .scene-time{font-size:12px}
+ #walkthrough .showcase-note p{font-size:17px;line-height:1.5}
+ #walkthrough .showcase-note small{font-size:11px}
+ #walkthrough .presentation-caveat{font-size:12px}
+ #walkthrough .presentation-tags span{font-size:11px}
+ #walkthrough .walkthrough-next{font-size:16px;padding:16px 24px}
+ #walkthrough .walkthrough-counter{font-size:13px}
+ #walkthrough .walkthrough-counter b{font-size:16px}
+ #walkthrough .walkthrough-next-label{font-size:11px}
+ #walkthrough .tour-finish button{font-size:16px}
+}
+@media(min-width:1500px){#presentation-layout{max-width:1450px;gap:110px}}
+@media(min-width:901px) and (max-height:780px){
+ #walkthrough .walkthrough-question{font-size:34px;margin-bottom:16px}
+ #walkthrough .answer-lead{font-size:23px;margin:18px 0}
+ #walkthrough .answer-points li{font-size:18px;line-height:1.5}
+ #walkthrough .answer-points{gap:13px;margin-top:18px}
+ #walkthrough .showcase-note{margin-top:20px}
+ #walkthrough .showcase-note p{font-size:14px}
+ #walkthrough .showcase-note small{font-size:10px}
+ #walkthrough .walkthrough-chapter{font-size:10px;margin-bottom:14px}
+ #walkthrough .question-number{font-size:12px}
+ #walkthrough .scene-time{font-size:10px}
+}
